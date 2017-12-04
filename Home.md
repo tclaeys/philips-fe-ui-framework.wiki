@@ -1216,6 +1216,8 @@ See a list of resources below that have inspired and helped us setting up the fr
 * [Inuitcss Grid](https://github.com/inuitcss)
 
 # Revision history
+* 12/05-2017
+        * Moved documentation to Github
 * 13/03/2015
 	* Updated the [rebranding template](#2014-rebranding-design).
 	* Updated the section [grid container](#container) on the new gutter-less grid class. 
